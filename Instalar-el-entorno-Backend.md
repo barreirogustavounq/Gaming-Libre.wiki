@@ -1,5 +1,3 @@
-# Instalar el entorno Backend
-
 ## Requisitos
 * [Java 8](https://www.java.com/es/download/ie_manual.jsp)
 * [Mongo DB](https://www.mongodb.com/try/download/community)
