@@ -1,0 +1,1 @@
+![Diagrama](https://media.discordapp.net/attachments/829838333362044949/890732991838564462/gaming-libre-arquitectura_2.jpg?width=909&height=559)
