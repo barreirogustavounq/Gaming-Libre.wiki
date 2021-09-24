@@ -1,7 +1,7 @@
 ## Objetivo Acordado con el docente:
 * En una landing page veo los productos disponibles para ser comprados (previamente cargados por script). Luego agrego un producto nuevo y aparece en mi landing page con productos disponible.
 
-## Diagrama de Arquitectura
+## [Diagrama de Arquitectura](https://github.com/barreirogustavounq/Gaming-Libre/wiki/Arquitectura)
 
 ## Backend
 Los componentes principales del backend son :  
