@@ -12,10 +12,10 @@
     * Hacer click en registar
 
 ## 2. Como Usuario quiero iniciar sesión
-    * Ir a la pagina de inicio
-    * Hacer click en iniciar sesión
-    * Completar los datos
-    * Hacer click en iniciar sesión
+     > Ir a la pagina de inicio
+     > Hacer click en iniciar sesión
+     > Completar los datos
+     > Hacer click en iniciar sesión
 
 ## 3. Como Usuario quiero ver los productos disponibles
     * Ir a la pagina de inicio
