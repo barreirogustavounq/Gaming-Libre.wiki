@@ -1,6 +1,6 @@
 # Casos de uso
 
-![alt text](https://cloud-ex42.usaupload.com/file/575e/useCases.drawio.png)
+![alt text](https://cloud-ex42.usaupload.com/file/5aJK/useCases_(1).jpg)
 
 ***
 
@@ -35,4 +35,7 @@
      * A continuación se mostrara una ventana emergente con los diferentes criterios de ordenamiento
      * Pulsar botón "Aplicar" 
      * Se mostraran todos los productos ordenados según el criterio establecido 
- 
+
+## 5. Como Usuario quiero buscar un producto por categoría
+     * Ir al Home
+     * Seleccionar una categoría
