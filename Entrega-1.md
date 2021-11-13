@@ -1,6 +1,6 @@
 # Casos de uso
 
-![alt text](https://cloud-ex42.usaupload.com/file/5705/useCases.jpg)
+![alt text](https://files.fm/thumb_show.php?i=fzknu7vsg)
 
 ***
 
