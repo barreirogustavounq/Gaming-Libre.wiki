@@ -30,7 +30,7 @@
     * Ir al logo de perfil
     * Ir a mis compras
 
-## 4. Como usuario ver mis publicaciones
+## 5. Como usuario ver mis publicaciones
     * Ir a la pagina de inicio
     * Buscar el producto elegido
     * Ir al logo de perfil
