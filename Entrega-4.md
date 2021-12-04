@@ -1,6 +1,6 @@
 # Casos de uso
 
-![alt text](https://ibb.co/XVh4gxd)
+![alt text](https://i.ibb.co/ZNnJPzw/entrega4-tip.jpg)
 
 ***
 
